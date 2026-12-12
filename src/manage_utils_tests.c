@@ -412,7 +412,7 @@ Ensure (manage_utils, concat_error_messages_empty_separator)
   g_ptr_array_free (arr, TRUE);
 }
 
-/* Test suite. */
+/* Resume scan tests */
 
 Ensure (manage_utils, resume_combines_empty_and_populated_exclusions)
 {
@@ -431,6 +431,8 @@ Ensure (manage_utils, resume_combines_empty_and_populated_exclusions)
       g_free (clean_excluded);
     }
 }
+
+/* Test suite. */
 
 int
 main (int argc, char **argv)
